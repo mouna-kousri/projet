@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "745468772710",
+    "project_id": "applicationanonyme-5ed28",
+    "storage_bucket": "applicationanonyme-5ed28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745468772710:android:1490ebbb41cb3d084b48a7",
+        "android_client_info": {
+          "package_name": "com.example.anonypost"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDYSsHuAdRQIoQBhlOV4Pw3kGi3A3s9o0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
